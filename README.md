@@ -21,6 +21,8 @@ Start with each project's `docs/senior-engineer-journal.md`, then read:
 3. `src/server/routes.ts` for API boundaries.
 4. `src/components/*` for how UI state connects to domain behavior.
 
+Then open the project's `codex.md`. It lists the project's engineering conventions, shows where the code follows or misses each one (with file:line evidence), and gives exercises with checks you can run in plain Node 22.6+ (`--experimental-strip-types`) without installing anything.
+
 ## Enterprise Readiness Pass
 
 Each project now includes production-shaped supporting modules and focused tests:
